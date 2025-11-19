@@ -1,0 +1,43 @@
+<!doctype html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>MiniQuiz — W3Schools Style</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="quiz.css">
+</head>
+<body>
+  <div class="container">
+    <aside class="sidebar">
+      <h3>Topics</h3>
+      <div id="topics">
+        <div class="topic" data-filter="all">All Questions</div>
+      </div>
+      <hr />
+      <div><strong>Score:</strong> <span id="score">0</span>/<span id="total">0</span></div>
+      <div style="margin-top:8px;"><strong>Answered:</strong> <span id="answered">0</span>/<span id="totalAnswered">0</span></div>
+      <div style="margin-top:8px;"><button id="restart" class="btn secondary">Restart</button></div>
+    </aside>
+
+    <main class="content">
+      <h2>MiniQuiz — Test Yourself</h2>
+
+      <div class="progress"><i id="progressBar"></i></div>
+
+      <div id="quizArea"></div>
+
+      <div class="actions">
+        <button id="prevBtn" class="btn secondary">Previous</button>
+        <button id="nextBtn" class="btn secondary">Next</button>
+        <button id="finishBtn" class="btn" style="display:none;">Finish</button>
+      </div>
+    </main>
+  </div>
+
+  <script src="quiz.js"></script>
+
+</body>
+</html>
